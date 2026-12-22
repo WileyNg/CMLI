@@ -1,5 +1,5 @@
 /* Offline cache. Bump VERSION whenever any file changes so phones pick up the update. */
-const VERSION = "cmli-v2";
+const VERSION = "cmli-v3";
 const FILES = [
   "./", "index.html", "style.css", "app.js", "manifest.webmanifest",
   "data/qb-core.js", "data/qb-01-02.js", "data/qb-03-04.js", "data/qb-05-07.js", "data/qb-08-09.js", "data/qb-extra.js", "data/viva.js",
